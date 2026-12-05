@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\github\studentcalculater\bin\Debug\net10.0\studentcalculater.exe
+C:\Users\User\Desktop\github\studentcalculater\bin\Debug\net10.0\studentcalculater.deps.json
+C:\Users\User\Desktop\github\studentcalculater\bin\Debug\net10.0\studentcalculater.runtimeconfig.json
+C:\Users\User\Desktop\github\studentcalculater\bin\Debug\net10.0\studentcalculater.dll
+C:\Users\User\Desktop\github\studentcalculater\bin\Debug\net10.0\studentcalculater.pdb
+C:\Users\User\Desktop\github\studentcalculater\obj\Debug\net10.0\studentcalculater.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\github\studentcalculater\obj\Debug\net10.0\studentcalculater.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\github\studentcalculater\obj\Debug\net10.0\studentcalculater.AssemblyInfo.cs
+C:\Users\User\Desktop\github\studentcalculater\obj\Debug\net10.0\studentcalculater.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\github\studentcalculater\obj\Debug\net10.0\studentcalculater.dll
+C:\Users\User\Desktop\github\studentcalculater\obj\Debug\net10.0\refint\studentcalculater.dll
+C:\Users\User\Desktop\github\studentcalculater\obj\Debug\net10.0\studentcalculater.pdb
+C:\Users\User\Desktop\github\studentcalculater\obj\Debug\net10.0\studentcalculater.genruntimeconfig.cache
+C:\Users\User\Desktop\github\studentcalculater\obj\Debug\net10.0\ref\studentcalculater.dll
